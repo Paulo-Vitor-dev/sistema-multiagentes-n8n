@@ -1,0 +1,28 @@
+# Arquitetura do Sistema Multiagentes
+
+O sistema utiliza uma arquitetura Supervisor + Especialistas.
+
+## Visão geral
+
+```text
+Telegram
+   │
+   ▼
+Identificação do tipo de mensagem
+   │
+   ├── Texto
+   │
+   └── Áudio
+        │
+        ▼
+   Transcrição com IA
+   │
+   ▼
+Agente Principal
+   │
+   ├── Agente de Suporte
+   ├── Agente Financeiro
+   └── Agente de Customer Success
+   │
+   ▼
+Resposta no Telegram

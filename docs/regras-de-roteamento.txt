@@ -1,0 +1,20 @@
+# Regras de Roteamento
+
+O agente principal classifica cada mensagem em uma das três áreas.
+
+## Financeiro
+
+Palavras ou intenções relacionadas:
+
+- boleto;
+- fatura;
+- pagamento;
+- pendência;
+- vencimento;
+- segunda via;
+- regularização.
+
+Destino:
+
+```text
+Agente Financeiro

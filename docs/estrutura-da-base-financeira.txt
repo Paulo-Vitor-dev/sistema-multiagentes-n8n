@@ -1,0 +1,28 @@
+# Estrutura da Base Financeira
+
+O agente financeiro consulta uma planilha utilizada como base demonstrativa.
+
+## Aba
+
+```text
+financeiro
+
+Campos
+Campo	Tipo	Descrição
+E-mail Cliente	texto	Chave utilizada para localizar o cliente
+status	texto	Situação do pagamento
+vencimento	data	Data de vencimento da fatura
+valor	número	Valor relacionado à cobrança
+link_fatura	URL	Link demonstrativo para pagamento
+Exemplos de status
+Pago
+Pendente
+Uso pelo agente
+
+O subagente financeiro utiliza o e-mail informado pelo cliente para consultar a linha correspondente.
+
+A resposta deve ser baseada apenas nos dados retornados pela planilha.
+
+Segurança
+
+A base incluída neste repositório deve conter exclusivamente informações fictícias ou anonimizadas.

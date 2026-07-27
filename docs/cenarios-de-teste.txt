@@ -1,0 +1,60 @@
+# Cenários de Teste
+
+## Teste 1 — Dúvida técnica
+
+### Mensagem
+
+```text
+O que é a taxa Selic?
+
+Resultado esperado
+Agente principal identifica intenção de suporte;
+agente de suporte explica o conceito;
+resposta é enviada pelo Telegram.
+
+Teste 2 — Pagamento pendente
+Mensagem
+Quero verificar se tenho alguma fatura pendente.
+Resultado esperado
+Agente principal encaminha para o financeiro;
+agente solicita nome e e-mail;
+base financeira é consultada;
+situação e link são retornados.
+
+Teste 3 — Segunda via
+Mensagem
+Preciso da segunda via do meu boleto.
+Resultado esperado
+solicitação encaminhada ao financeiro;
+cliente é identificado pelo e-mail;
+link da fatura é enviado.
+
+Teste 4 — Agendamento
+Mensagem
+Quero conversar com um assessor.
+Resultado esperado
+agente de Customer Success realiza qualificação;
+solicita data, horário, nome e e-mail;
+cria o evento no Google Calendar;
+retorna confirmação e link.
+
+Teste 5 — Mensagem de áudio
+Entrada
+
+Mensagem de voz contendo uma dúvida financeira.
+
+Resultado esperado
+áudio é baixado;
+conteúdo é transcrito;
+agente principal classifica a intenção;
+especialista adequado é acionado;
+resposta é enviada em texto.
+Teste 6 — Intenção incorreta no subagente
+Situação
+
+O agente de suporte recebe uma solicitação sobre boleto.
+
+Resultado esperado
+subagente devolve o controle;
+agente principal solicita esclarecimento ou reclassifica;
+o sinal interno não é exibido ao usuário.

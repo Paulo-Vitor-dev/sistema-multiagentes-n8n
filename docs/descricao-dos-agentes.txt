@@ -1,0 +1,59 @@
+# Descrição dos Agentes
+
+O sistema utiliza uma arquitetura composta por um agente principal e três subagentes especializados.
+
+## Agente Principal — Orquestrador
+
+Responsável por:
+
+- receber as solicitações;
+- identificar a intenção do usuário;
+- selecionar o especialista adequado;
+- acionar o subagente correspondente;
+- devolver a resposta ao usuário;
+- manter a experiência de atendimento centralizada.
+
+O agente principal não deve resolver solicitações especializadas diretamente.
+
+---
+
+## Agente de Suporte
+
+Especialista técnico e educacional.
+
+Responsável por:
+
+- esclarecer dúvidas conceituais;
+- explicar produtos financeiros;
+- responder perguntas sobre Selic, CDB, LCI, ações, fundos imobiliários e Tesouro;
+- orientar o cliente sem realizar recomendação personalizada de investimento.
+
+---
+
+## Agente Financeiro
+
+Especialista em processos financeiros.
+
+Responsável por:
+
+- consultar pagamentos pendentes;
+- verificar regularização financeira;
+- fornecer segunda via de boleto;
+- consultar vencimentos;
+- disponibilizar links de fatura;
+- trabalhar somente com informações encontradas na base financeira.
+
+---
+
+## Agente de Customer Success
+
+Especialista em relacionamento e agendamentos.
+
+Responsável por:
+
+- qualificar o interesse do cliente;
+- identificar objetivos;
+- preparar o contato com um assessor;
+- agendar reuniões;
+- criar eventos no Google Calendar;
+- enviar convite e link da videochamada.
